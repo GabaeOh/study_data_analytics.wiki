@@ -37,7 +37,7 @@
 | 여럿변수   | X(범주형) / Y(범주형) | 항목이 서로 독립 여부        | Chi2 Test                                      |
 
  
-###  예측 데이터 분석(PDA, Predictive Data Analysis)![](https://github.com/GabaeOh/study_data_analytics/tree/main/images /다변수 검증 절차.png)
+###  예측 데이터 분석(PDA, Predictive Data Analysis)
 - 규명된 변수 간 관계 수식(공식)화(Modeling)
 - 관계식(모델) 만들고, 최적 조건 예측 : 의미 있는 y=f(x) 도출
 - 새로운 데이터에 대한 예측 --> 기계학습.
