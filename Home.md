@@ -43,4 +43,4 @@
 - 새로운 데이터에 대한 예측 --> 기계학습.
 
 #### 다변수 검증 절차
-![](./images/다변수 검증 절차.png)
+![](https://github.com/GabaeOh/study_data_analytics/blob/main/images/다변수%20검증%20절차.png)
